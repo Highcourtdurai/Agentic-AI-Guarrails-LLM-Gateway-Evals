@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/RAG-Tutorials-main/.venv/Scripts/python.exe",
+  "jupyter.notebookFileRoot": "${workspaceFolder}/RAG-Tutorials-main"
+}

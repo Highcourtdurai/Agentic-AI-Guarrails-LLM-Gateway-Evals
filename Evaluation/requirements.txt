@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-groq
+langsmith
+python-dotenv
+langchain_tavily
+ipykernel
